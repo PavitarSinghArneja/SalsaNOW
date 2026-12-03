@@ -120,6 +120,7 @@
     <Compile Include="Fork\FolderBackups\BackupEngine.cs" />
     <Compile Include="Fork\DevToolsInstaller.cs" />
     <Compile Include="Background\BackgroundTasks.cs" />
+    <Compile Include="Background\JumpIntoAction.cs" />
     <Compile Include="Background\FinalBackgroundTasks.cs" />
     <Compile Include="Background\SalsaNOWSettingsApply.cs" />
     <Compile Include="Core\NativeMethods.cs" />
